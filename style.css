@@ -1,0 +1,61 @@
+*{
+    box-sizing: border-box; 
+    
+}
+body{
+    padding: 0;
+}
+
+main{
+    max-width: 1000px;
+    width: 80%;
+    margin: auto;
+    background-color: bisque;
+    padding: 10px;
+}
+nav ul{
+    display: grid;
+    grid-template-columns: 100px 100px;
+    list-style-type: none;
+    gap: 5px;
+    padding: 0px;
+}
+nav ul a{
+    text-decoration: none;
+    color: whitesmoke;
+}
+nav ul li{
+    background-color: blueviolet;
+    text-align: center;
+    padding: 5px 10px;
+
+}
+nav ul li :hover{
+    background-color: indianred;
+}
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    
+}
+nav{
+    background-color: black;
+}
+header{
+    padding: 100px 0 0 0 ;
+}
+#elso{
+    border: 1px solid brown;
+    padding: 10px;
+    position: relative;
+}
+#elso span{
+    position: absolute;
+    color: red;
+    font-weight: bold;
+    font-size: 20px;
+    right: 10px;
+    bottom: 10px;
+}
