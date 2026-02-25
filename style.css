@@ -40,9 +40,7 @@ nav{
     right: 0;
     
 }
-nav{
-    background-color: black;
-}
+
 header{
     padding: 100px 0 0 0 ;
 }
@@ -58,4 +56,18 @@ header{
     font-size: 20px;
     right: 10px;
     bottom: 10px;
+}
+.kosar span{
+    position: absolute;
+    color: red;
+    font-weight: bold;
+    font-size: 20px;
+    right: -10px;
+    top: -10px;
+}
+.kosar{
+    position: absolute;
+    color: red;
+    right: 10px;
+    top: 10px;
 }
